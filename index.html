@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Eliya Dwi Novitasari</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #1f2937;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: #ffffff;
+      max-width: 900px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+    }
+
+    /* Bagian Profil */
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      padding-bottom: 30px;
+      border-bottom: 2px solid #e5e7eb;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .profile-img {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #2563eb;
+      background-color: #e5e7eb;
+    }
+
+    .profile-info h1 {
+      font-size: 28px;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .profile-info p {
+      font-size: 16px;
+      color: #4b5563;
+      line-height: 1.5;
+    }
+
+    /* Grid 2 Kolom */
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background-color: #f9fafb;
+      padding: 22px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      color: #1e3a8a;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      color: #111827;
+      margin-top: 12px;
+      margin-bottom: 6px;
+    }
+
+    .card h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .card p, .card ul {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #374151;
+    }
+
+    .card ul {
+      padding-left: 18px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    /* Badge Keahlian */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-badge {
+      background-color: #dbeafe;
+      color: #1e40af;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Link Kontak */
+    .contact-links a {
+      display: block;
+      color: #2563eb;
+      text-decoration: none;
+      margin-bottom: 8px;
+      font-size: 14px;
+      word-break: break-all;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Profil -->
+    <header class="profile-header">
+      <!-- Jika ingin memakai foto sendiri, unggah foto ke repository lalu ganti src="foto.jpg" -->
+      <img src="https://via.placeholder.com/115" alt="Foto Profil Eliya Dwi Novitasari" class="profile-img">
+      <div class="profile-info">
+        <h1>Halo, saya Eliya Dwi Novitasari</h1>
+        <p>Saya merupakan seorang mahasiswa Ilmu Komputer Universitas PGRI Wiranegara.</p>
+      </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="content-grid">
+      <!-- Tentang Saya -->
+      <section class="card">
+        <h2>Tentang Saya</h2>
+
+        <h3>Perkenalan</h3>
+        <p>
+          Nama saya Eliya Dwi Novitasari. Saya berasal dari Kec. Grati, Kab. Pasuruan,
+          dan saat ini sedang menempuh pendidikan di Universitas PGRI Wiranegara pada
+          program studi Ilmu Komputer.
+        </p>
+
+        <h3>Latar Belakang</h3>
+        <p>
+          Saya memiliki ketertarikan pada kegiatan yang melibatkan kerja sama tim dan organisasi.
+          Saat ini, saya aktif sebagai anggota Himpunan Mahasiswa Ilmu Komputer (HIMASTER) dan
+          turut membantu pelaksanaan program kerja. Dari pengalaman tersebut, saya terbiasa
+          mengelola waktu antara tugas kuliah dan kegiatan organisasi.
+        </p>
+
+        <h3>Minat</h3>
+        <p>
+          Di waktu luang, saya sangat tertarik dengan seni musik. Bagi saya, menekuni minat ini
+          bukan hanya sekadar hobi, tetapi juga cara untuk melatih kedisiplinan dan menyalurkan
+          kreativitas.
+        </p>
+      </section>
+
+      <!-- Keahlian -->
+      <section class="card">
+        <h2>Keahlian</h2>
+        <div class="skills-list">
+          <span class="skill-badge">Kerja Sama Tim</span>
+          <span class="skill-badge">Manajemen Waktu</span>
+          <span class="skill-badge">Pemecahan Masalah</span>
+          <span class="skill-badge">Pengolahan Dokumen</span>
+        </div>
+      </section>
+
+      <!-- Proyek / Karya, Pengalaman, atau Kegiatan -->
+      <section class="card">
+        <h2>Proyek, Pengalaman &amp; Kegiatan</h2>
+        <ul>
+          <li><strong>Karya Tulis &amp; Laporan:</strong> Menulis artikel atau laporan untuk tugas kuliah.</li>
+          <li><strong>Organisasi HIMASTER:</strong> Berpengalaman menjadi sekretaris, ketua pelaksana kegiatan, dan saat ini menjabat sebagai ketua divisi kerohanian.</li>
+          <li><strong>Ekstrakurikuler:</strong> Aktif dalam kegiatan ekstrakurikuler tari, paduan suara (padus), dan pramuka.</li>
+          <li><strong>Prestasi &amp; Lomba:</strong> Meraih juara 2 lomba hafalan saat di SMK serta pernah mengikuti lomba puisi di kampus.</li>
+        </ul>
+      </section>
+
+      <!-- Kontak -->
+      <section class="card">
+        <h2>Kontak</h2>
+        <div class="contact-links">
+          <a href="mailto:eliyanovitasari725@gmail.com">Email: eliyanovitasari725@gmail.com</a>
+          <a href="https://github.com/eliyanovi13" target="_blank">GitHub: @eliyanovi13</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
